@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img" aria-label="Ilustração de uma cruz de saúde com linha de batimento">
+  <rect width="640" height="300" rx="20" fill="#DDF3EA"/>
+  <circle cx="540" cy="70" r="120" fill="#BFE8D6"/>
+  <circle cx="90" cy="290" r="130" fill="#C9EBDC"/>
+  <circle cx="575" cy="245" r="22" fill="#FFD23F"/>
+  <path d="M286 50h68v70h70v68h-70v70h-68v-70h-70v-68h70z" fill="#00855F"/>
+  <path d="M30 170h150l22-38 32 78 28-56 18 16h130" fill="none" stroke="#0F2E3D" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M440 170h170" fill="none" stroke="#0F2E3D" stroke-width="8" stroke-linecap="round"/>
+</svg>
