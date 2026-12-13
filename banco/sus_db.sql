@@ -1,5 +1,5 @@
 -- =====================================================
--- Saúde para todos (SUS) - banco de dados de agendamento
+-- Saúde para todos (SUS) -- banco de dados de agendamento
 -- Rodar no MySQL Workbench / phpMyAdmin (XAMPP + MariaDB)
 -- =====================================================
 
