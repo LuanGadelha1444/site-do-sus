@@ -1,6 +1,6 @@
 # Saúde para todos (SUS)
 
-Site de agendamento de consulta, vacina e exame, feito com PHP, MariaDB e XAMPP.
+Site de agendamento de consulta, vacina e exame, feito com PHP,  MariaDB e XAMPP.
 
 ## Estrutura
 
