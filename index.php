@@ -1,3 +1,7 @@
+<?php
+  include("conexao.php");
+  $unidades = mysqli_query($conexao, "SELECT id_unidade, nome FROM unidade");
+?>
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -74,7 +78,7 @@
       <section class="secao" id="agendar">
         <h2>Formulário de agendamento</h2>
 
-        <form class="folha" action="#" method="post">
+        <form class="folha" action="cadastro.php" method="post">
 
           <fieldset class="etapa">
             <legend><span class="num">1</span>Seus dados</legend>
@@ -132,10 +136,9 @@
               <label for="unidade">Unidade de saúde</label>
               <select id="unidade" name="unidade" required>
                 <option value="" selected disabled>Escolha a unidade</option>
-                <option>UBS Centro</option>
-                <option>UBS Bairro Norte</option>
-                <option>UBS Bairro Sul</option>
-                <option>Policlínica Municipal</option>
+                <?php while($u = mysqli_fetch_assoc($unidades)){ ?>
+                <option value="<?php echo $u['id_unidade']; ?>"><?php echo htmlspecialchars($u['nome']); ?></option>
+                <?php } ?>
               </select>
             </div>
 
@@ -148,8 +151,8 @@
               <label for="turno">Turno</label>
               <select id="turno" name="turno" required>
                 <option value="" selected disabled>Escolha o turno</option>
-                <option>Manhã</option>
-                <option>Tarde</option>
+                <option value="manha">Manhã</option>
+                <option value="tarde">Tarde</option>
               </select>
             </div>
 
