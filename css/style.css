@@ -232,7 +232,7 @@ input:user-invalid, select:user-invalid, textarea:user-invalid { border-color: v
 .aceite { display: flex; gap: 0.75rem; align-items: flex-start; font-size: 0.9375rem; color: var(--suave); }
 .aceite input { flex: none; width: 1.25rem; height: 1.25rem; margin-top: 0.15rem; accent-color: var(--verde); }
 
-/* ---------- Contato e rodapé ---------- */
+/* --------- Contato e rodapé --------- */
 .contato { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
 .contato p { margin: 0; }
 .contato strong { display: block; font-family: var(--titulos); font-size: 1.1rem; color: var(--marinho); }
